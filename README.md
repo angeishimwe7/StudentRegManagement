@@ -12,7 +12,7 @@ It also includes a bonus feature that allows users to retrieve and view an indiv
 
 The following technologies and tools were used to develop this application:
 
-- **Java 17** – Programming language.
+- **Java 17+** – Programming language.
 - **Spring Boot 3.3** – Application framework.
 - **Spring MVC** – Handles web requests and responses.
 - **Spring IoC Container** – Manages application objects and dependencies.
